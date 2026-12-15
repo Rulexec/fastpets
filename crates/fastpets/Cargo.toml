@@ -1,0 +1,31 @@
+[package]
+name = "fastpets"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[[bin]]
+name = "fastpets"
+path = "src/main.rs"
+
+[dependencies]
+fastpets-protocol = { workspace = true }
+fastpets-pet = { workspace = true }
+fastpets-state = { workspace = true }
+fastpets-server = { workspace = true }
+fastpets-render = { workspace = true }
+fastpets-logs = { workspace = true }
+
+clap = { workspace = true }
+serde = { workspace = true }
+toml = { workspace = true }
+dirs = { workspace = true }
+getrandom = { workspace = true }
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+tracing-appender = { workspace = true }
+ctrlc = { workspace = true }
+
+[dev-dependencies]
+tempfile = { workspace = true }

@@ -1,0 +1,7 @@
+{
+  "id": "malou",
+  "displayName": "Malou",
+  "description": "A V2 pet with the 8x11 gaze grid.",
+  "spritesheetPath": "spritesheet.webp",
+  "spriteVersionNumber": 2
+}

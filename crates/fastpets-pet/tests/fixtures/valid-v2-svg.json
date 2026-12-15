@@ -1,0 +1,7 @@
+{
+  "id": "vector-cat",
+  "displayName": "Vector Cat",
+  "description": "A vector atlas pet.",
+  "spritesheetPath": "spritesheet.svg",
+  "spriteVersionNumber": 2
+}

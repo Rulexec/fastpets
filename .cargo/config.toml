@@ -1,0 +1,5 @@
+# Cargo aliases. `cargo xtask check` and `cargo check-all` both run the full
+# local check suite (fmt --check + clippy -D warnings + cargo test --workspace).
+[alias]
+xtask = "run -p xtask --"
+check-all = "xtask check"

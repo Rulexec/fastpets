@@ -1,0 +1,14 @@
+{
+  "id": "field-heavy-cat",
+  "displayName": "Field Heavy Cat",
+  "description": "Carries every openpets field fastpets ignores.",
+  "spritesheetPath": "spritesheet.webp",
+  "gazeAnchor": { "x": 0.5, "y": 0.4 },
+  "wardrobe": { "outfits": [], "schedule": [] },
+  "activities": [],
+  "category": "cats",
+  "subcategory": "hoodie",
+  "sourceUrl": "https://example.com/cat",
+  "xHandle": "example",
+  "futureField": true
+}

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1536 1872">
+  <!-- No explicit width/height: percentages are not accepted, so this must
+       be rejected even though the viewBox alone matches. -->
+  <rect x="0" y="0" width="192" height="208" fill="#3366cc"/>
+</svg>

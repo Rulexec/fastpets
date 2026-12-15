@@ -1,0 +1,34 @@
+[package]
+name = "fastpets-render"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+fastpets-pet = { workspace = true }
+fastpets-state = { workspace = true }
+# Plan 12: `UnreadKind` / `LogLevel` (protocol, pure) and the view-model
+# structs of the service log store (`LogService`, `LogLine`).
+fastpets-protocol = { workspace = true }
+fastpets-logs = { workspace = true }
+tracing = { workspace = true }
+
+# Render stack decided in plan 02 (winit 0.30 + wgpu; see SPIKES.md and the
+# grand-plan decision log). Pinned here since the decision; the real window
+# code lands in plan 06. `objc2` pairs with objc2-app-kit for the early
+# accessory-policy belt-and-braces (the spike's pattern).
+winit = { workspace = true }
+wgpu = { workspace = true }
+cosmic-text = { workspace = true }
+objc2 = { workspace = true }
+objc2-app-kit = { workspace = true }
+# StackBlock for the NSEvent global mouse monitor (plan 08 click-through).
+block2 = { workspace = true }
+# NSWindow pointer access via winit's rwh_06 (plan 08).
+raw-window-handle = { workspace = true }
+# NSString titles + NSObject for the status-bar menu (plan 09).
+objc2-foundation = { workspace = true }
+pollster = { workspace = true }
+bytemuck = { workspace = true }
+image = { workspace = true }

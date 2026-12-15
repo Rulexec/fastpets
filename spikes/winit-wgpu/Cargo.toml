@@ -1,0 +1,24 @@
+[package]
+name = "spike-winit-wgpu"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+# Standalone spike for plan 02 (winit 0.30 + wgpu + cosmic-text candidate).
+# The empty [workspace] table keeps this project OUT of the fastpets root
+# workspace (whose members are crates/*) and gives it its own target/ dir.
+[workspace]
+
+[dependencies]
+winit = "0.30"
+wgpu = "30"
+cosmic-text = "0.19"
+image = "0.25"
+pollster = "0.4"
+bytemuck = { version = "1", features = ["derive"] }
+objc2 = "0.6"
+objc2-app-kit = { version = "0.3", features = ["NSApplication", "NSScreen", "NSRunningApplication"] }
+
+# Keep release defaults (no LTO/strip tweaks) so build time / binary size
+# numbers are comparable and honest.
+[profile.release]
